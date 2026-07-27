@@ -26,4 +26,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0175-combine-two-tables](https://github.com/Qivoxe/verseprob/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/Qivoxe/verseprob/tree/master/0176-second-highest-salary) |
 | [0595-big-countries](https://github.com/Qivoxe/verseprob/tree/master/0595-big-countries) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Qivoxe/verseprob/tree/master/0002-add-two-numbers) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Qivoxe/verseprob/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Qivoxe/verseprob/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
