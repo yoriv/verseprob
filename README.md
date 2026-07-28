@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Qivoxe/verseprob/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Qivoxe/verseprob/tree/master/0014-longest-common-prefix) |
+| [0066-plus-one](https://github.com/Qivoxe/verseprob/tree/master/0066-plus-one) |
 ## Hash Table
 |  |
 | ------- |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Qivoxe/verseprob/tree/master/0002-add-two-numbers) |
+| [0066-plus-one](https://github.com/Qivoxe/verseprob/tree/master/0066-plus-one) |
 ## Recursion
 |  |
 | ------- |
