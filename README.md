@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Qivoxe/verseprob/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Qivoxe/verseprob/tree/master/0014-longest-common-prefix) |
 | [0066-plus-one](https://github.com/Qivoxe/verseprob/tree/master/0066-plus-one) |
+| [1480-running-sum-of-1d-array](https://github.com/Qivoxe/verseprob/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -42,4 +43,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Qivoxe/verseprob/tree/master/0002-add-two-numbers) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Qivoxe/verseprob/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
