@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Qivoxe/verseprob/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0066-plus-one](https://github.com/Qivoxe/verseprob/tree/master/0066-plus-one) |
 | [1480-running-sum-of-1d-array](https://github.com/Qivoxe/verseprob/tree/master/1480-running-sum-of-1d-array) |
+| [2460-apply-operations-to-an-array](https://github.com/Qivoxe/verseprob/tree/master/2460-apply-operations-to-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -60,4 +61,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Qivoxe/verseprob/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [2460-apply-operations-to-an-array](https://github.com/Qivoxe/verseprob/tree/master/2460-apply-operations-to-an-array) |
+## Simulation
+|  |
+| ------- |
+| [2460-apply-operations-to-an-array](https://github.com/Qivoxe/verseprob/tree/master/2460-apply-operations-to-an-array) |
 <!---LeetCode Topics End-->
