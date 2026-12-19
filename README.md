@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Qivoxe/verseprob/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/Qivoxe/verseprob/tree/master/0006-zigzag-conversion) |
 | [0014-longest-common-prefix](https://github.com/Qivoxe/verseprob/tree/master/0014-longest-common-prefix) |
 ## Trie
@@ -61,10 +62,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Qivoxe/verseprob/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Qivoxe/verseprob/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [2460-apply-operations-to-an-array](https://github.com/Qivoxe/verseprob/tree/master/2460-apply-operations-to-an-array) |
 ## Simulation
 |  |
 | ------- |
 | [2460-apply-operations-to-an-array](https://github.com/Qivoxe/verseprob/tree/master/2460-apply-operations-to-an-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Qivoxe/verseprob/tree/master/0005-longest-palindromic-substring) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Qivoxe/verseprob/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
