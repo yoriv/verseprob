@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Qivoxe/verseprob/tree/master/0001-two-sum) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/Qivoxe/verseprob/tree/master/0030-substring-with-concatenation-of-all-words) |
 ## String
 |  |
 | ------- |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/Qivoxe/verseprob/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/Qivoxe/verseprob/tree/master/0008-string-to-integer-atoi) |
 | [0014-longest-common-prefix](https://github.com/Qivoxe/verseprob/tree/master/0014-longest-common-prefix) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/Qivoxe/verseprob/tree/master/0030-substring-with-concatenation-of-all-words) |
 ## Trie
 |  |
 | ------- |
@@ -79,4 +81,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Qivoxe/verseprob/tree/master/0005-longest-palindromic-substring) |
+## Sliding Window
+|  |
+| ------- |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/Qivoxe/verseprob/tree/master/0030-substring-with-concatenation-of-all-words) |
 <!---LeetCode Topics End-->
