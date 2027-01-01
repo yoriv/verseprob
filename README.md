@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Qivoxe/verseprob/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/Qivoxe/verseprob/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/Qivoxe/verseprob/tree/master/0008-string-to-integer-atoi) |
+| [0010-regular-expression-matching](https://github.com/Qivoxe/verseprob/tree/master/0010-regular-expression-matching) |
 | [0014-longest-common-prefix](https://github.com/Qivoxe/verseprob/tree/master/0014-longest-common-prefix) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Qivoxe/verseprob/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/Qivoxe/verseprob/tree/master/0076-minimum-window-substring) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Qivoxe/verseprob/tree/master/0002-add-two-numbers) |
+| [0010-regular-expression-matching](https://github.com/Qivoxe/verseprob/tree/master/0010-regular-expression-matching) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Qivoxe/verseprob/tree/master/0025-reverse-nodes-in-k-group) |
 ## Prefix Sum
 |  |
@@ -82,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Qivoxe/verseprob/tree/master/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/Qivoxe/verseprob/tree/master/0010-regular-expression-matching) |
 ## Manacher
 |  |
 | ------- |
